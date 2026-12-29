@@ -1,8 +1,8 @@
 Project: Delivery Drone 
-Maximum Altitude: 40 m 
-Payload Capacity: 2 kg 
-Flight Mode: Autonomous
-Return to Home: Disabled 
+Maximum Altitude: 20 m 
+Payload Capacity: 1 kg 
+Flight Mode: Autonomous 
+Return to Home: Enabled 
 Camera Resolution: 720p 
 Battery Capacity: 4000 mAh 
 Obstacle Detection: Enabled 
